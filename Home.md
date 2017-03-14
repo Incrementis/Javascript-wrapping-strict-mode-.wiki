@@ -7,7 +7,7 @@ For the sake of completeness there will be aspects which can also be found in ["
 
 
 ## Wrapping
-Wrapping is a synonym for engulf something. In this project the code of every file is engulfed in a function as follows:
+Wrapping is a synonym for engulfing something. In this project the code of every file is engulfed in a function as follows:
 
 ```javascript
 //Wrapping the function into a function
