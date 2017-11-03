@@ -1,5 +1,9 @@
 # Welcome to the Javascript-wrapping-strict-mode- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 The project ["Javascript-concatenating-strict-files-"](https://github.com/Incrementis/Javascript-concatenating-strict-files-) explains the difficulty in strict mode when concatenating two js files.
 Based on that knowledge wrapping the body of more than one js file is an option to overcome the difficulty.
 
