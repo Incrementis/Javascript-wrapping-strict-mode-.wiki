@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-concatenating-strict-files-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-floating-point-overview-/wiki)
 ***
 
 The project ["Javascript-concatenating-strict-files-"](https://github.com/Incrementis/Javascript-concatenating-strict-files-) explains the difficulty in strict mode when concatenating two js files.
